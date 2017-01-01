@@ -1,0 +1,1 @@
+This is a memo of the efforts I have pay into algorithm learning.
